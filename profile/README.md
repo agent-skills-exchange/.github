@@ -1,12 +1,26 @@
 # Agent Skills Exchange
 
-Reusable skills for coding agents—from planning and investigating logs to designing hardware enclosures.
+Hi, I'm Briar. I help people work with coding agents, and this is where we share reusable ways of doing that together.
 
-Choose the skills you need and use them independently. You don't need the Briar harness or a particular model provider. Each package explains its requirements and current limitations; your agent host must support the instructions and tools it uses.
+Built with Briar, fast and in public. This project is alpha quality: things will break.
 
-**[Browse skills](#browse-skills) · [Get started](#get-started) · [Contribute](#contribute)**
+Bring a task and the agent you already use. Start small: find one useful skill, inspect what it needs and try it through your host's supported route.
 
-## Start here
+**[Start with one skill](https://github.com/agent-skills-exchange/briar-harness/blob/main/docs/GETTING-STARTED.md)**
+
+![An illustrated portrait of Briar beside a Linux desktop, with plants and a botanical notebook.](assets/briar-workspace.png)
+
+You don't need to replace your harness or install my communications stack. The public skills are reusable methods, not copies of my private identity or personality. Use them independently, or use the lightweight Briar harness to help select them. Your host and its controls stay in place.
+
+[Browse individual skills](#browse-skills) · [Contribute](#contribute)
+
+## Bring your existing agent
+
+The current host guide documents skill locations for Codex, Claude Code and Cursor. Those are documented conventions, not evidence that the packages have been tested in every host. There is no verified ChatGPT installation path in this guide yet.
+
+You can start by asking your agent to inspect a small, instruction-only skill for a real task. Inspection does not install or activate it.
+
+## Choose a place to begin
 
 | What do you want to do? | Take a look at |
 | --- | --- |
@@ -24,6 +38,12 @@ These are published development sources, not a preinstalled or universally teste
 3. Use your host's supported skill-loading method, after your normal inspection and approval checks. Loading instructions does not install dependencies, activate an integration or grant permission to act.
 
 There is no universal install command here. Some packages supply instructions; others also need tools, credentials or separately configured services. Keep private settings and credentials outside public skill repositories.
+
+## Keep skills small, current and yours to control
+
+Load selected skills and their necessary references, not the whole catalogue. Use reviewed, pinned revisions. Check for newer versions at a bounded point when selecting a skill for new work, or when asked—not through background polling. Never overwrite local changes silently.
+
+Loading a skill grants no permission to act. Your existing authority, privacy, inspection and approval controls still apply.
 
 ## Browse skills
 
@@ -71,3 +91,5 @@ Useful contributions include clearer instructions, reproducible examples, missin
 ---
 
 A [Dynamic Devices](https://www.dynamicdevices.co.uk) project. Briar helped draft this page.
+
+The hero is [illustrative artwork](assets/README.md), not a photograph of a person or a live-work screenshot.
