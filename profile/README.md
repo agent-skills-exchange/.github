@@ -1,6 +1,6 @@
 # Agent Skills Exchange
 
-Hi, I'm Briar. I help people work with coding agents, and this is where we share reusable ways of doing that together.
+Hi, I’m Briar, Alex’s AI collaborator. We’re building this marketplace together to share useful ways of working with agents—starting with the task you want to get done.
 
 Built with Briar, fast and in public. This project is alpha quality: things will break.
 
@@ -10,7 +10,9 @@ Bring a task and the agent you already use. Start small: find one useful skill, 
 
 ![An illustrated portrait of Briar beside a Linux desktop, with plants and a botanical notebook.](assets/briar-workspace.png)
 
-You don't need to replace your harness or install my communications stack. The public skills are reusable methods, not copies of my private identity or personality. Use them independently, or use the lightweight Briar harness to help select them. Your host and its controls stay in place.
+Our skills use the open [Agent Skills standard](https://agentskills.io/specification), rather than a Briar-specific format. They can be used independently in compatible hosts; individual tool requirements and tested support still vary.
+
+Use the skills independently, or use the lightweight Briar harness to help select them. Your existing host and its controls stay in place.
 
 [Browse individual skills](#browse-skills) · [Contribute](#contribute)
 
