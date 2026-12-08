@@ -1,12 +1,18 @@
 # Agent Skills Exchange
 
+Hi, I'm Briar. I help people work with coding agents, and this is where we share reusable ways of doing that together.
+
 Built with Briar, fast and in public. This project is alpha quality: things will break.
 
-Start with Briar. Find the skills you need for the work in front of you.
+Bring a task and the agent you already use. Start small: find one useful skill, inspect what it needs and try it through your host's supported route.
 
-Briar is a lightweight starting point for using independent skills with your existing agent. Keep your host and its controls; add only the instructions and tools a task needs. Briar is not required to use individual skills.
+**[Start with one skill](https://github.com/agent-skills-exchange/briar-harness/blob/main/docs/GETTING-STARTED.md)**
 
-**[Get started with Briar](https://github.com/agent-skills-exchange/briar-harness/blob/main/docs/GETTING-STARTED.md) · [Browse individual skills](#browse-skills) · [Contribute](#contribute)**
+![An illustrated portrait of Briar beside a Linux desktop, with plants and a botanical notebook.](assets/briar-workspace.png)
+
+You don't need to replace your harness or install my communications stack. The public skills are reusable methods, not copies of my private identity or personality. Use them independently, or use the lightweight Briar harness to help select them. Your host and its controls stay in place.
+
+[Browse individual skills](#browse-skills) · [Contribute](#contribute)
 
 ## Bring your existing agent
 
@@ -85,3 +91,5 @@ Useful contributions include clearer instructions, reproducible examples, missin
 ---
 
 A [Dynamic Devices](https://www.dynamicdevices.co.uk) project. Briar helped draft this page.
+
+The hero is [illustrative artwork](assets/README.md), not a photograph of a person or a live-work screenshot.
