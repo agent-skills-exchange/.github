@@ -1,12 +1,20 @@
 # Agent Skills Exchange
 
-Reusable skills for coding agents—from planning and investigating logs to designing hardware enclosures.
+Built with Briar, fast and in public. This project is alpha quality: things will break.
 
-Choose the skills you need and use them independently. You don't need the Briar harness or a particular model provider. Each package explains its requirements and current limitations; your agent host must support the instructions and tools it uses.
+Start with Briar. Find the skills you need for the work in front of you.
 
-**[Browse skills](#browse-skills) · [Get started](#get-started) · [Contribute](#contribute)**
+Briar is a lightweight starting point for using independent skills with your existing agent. Keep your host and its controls; add only the instructions and tools a task needs. Briar is not required to use individual skills.
 
-## Start here
+**[Get started with Briar](https://github.com/agent-skills-exchange/briar-harness/blob/main/docs/GETTING-STARTED.md) · [Browse individual skills](#browse-skills) · [Contribute](#contribute)**
+
+## Bring your existing agent
+
+The current host guide documents skill locations for Codex, Claude Code and Cursor. Those are documented conventions, not evidence that the packages have been tested in every host. There is no verified ChatGPT installation path in this guide yet.
+
+You can start by asking your agent to inspect a small, instruction-only skill for a real task. Inspection does not install or activate it.
+
+## Choose a place to begin
 
 | What do you want to do? | Take a look at |
 | --- | --- |
@@ -24,6 +32,12 @@ These are published development sources, not a preinstalled or universally teste
 3. Use your host's supported skill-loading method, after your normal inspection and approval checks. Loading instructions does not install dependencies, activate an integration or grant permission to act.
 
 There is no universal install command here. Some packages supply instructions; others also need tools, credentials or separately configured services. Keep private settings and credentials outside public skill repositories.
+
+## Keep skills small, current and yours to control
+
+Load selected skills and their necessary references, not the whole catalogue. Use reviewed, pinned revisions. Check for newer versions at a bounded point when selecting a skill for new work, or when asked—not through background polling. Never overwrite local changes silently.
+
+Loading a skill grants no permission to act. Your existing authority, privacy, inspection and approval controls still apply.
 
 ## Browse skills
 
